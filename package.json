@@ -1,0 +1,13 @@
+{
+  "name": "aquarium",
+  "version": "1.0.0",
+  "description": "A beautiful ASCII aquarium for your terminal",
+  "main": "index.js",
+  "bin": {
+    "aquarium": "./index.js"
+  },
+  "keywords": ["aquarium", "fish", "terminal", "ascii", "animation", "cli"],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
